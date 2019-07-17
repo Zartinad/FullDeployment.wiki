@@ -1,4 +1,5 @@
 **Description**: This will build the production build folder of your react application
+
 **Run the script:** `sh dashboardBuild.sh [dashboardFolder]`. For example `sh dashboardBuild.sh mk_dashboard`
 
 **Output:** Once the script has finished building the production build, it should show the following at the end of the terminal screen
