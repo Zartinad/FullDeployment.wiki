@@ -2,8 +2,8 @@ FullDeployment is meant to automate deploying a multi-server application using L
  
 Follow the steps below:
 
-0. [React/Vue Setup](https://github.com/zartinad/fulldeployment/wiki/reactsetup)
-1. [installDependancies.sh](https://github.com/zartinad/fulldeployment/wiki/installDependancies)
-2. [dashboardBuild.sh](https://github.com/zartinad/fulldeployment/wiki/dashboardBuild)
-3. [nginxConfig.sh](https://github.com/zartinad/fulldeployment/wiki/nginxConfig)
+0. [React/Vue Setup](https://github.com/zartinad/fulldeployment/wiki/react-setup)
+1. [installDependancies.sh](https://github.com/zartinad/fulldeployment/wiki/install-Dependancies)
+2. [dashboardBuild.sh](https://github.com/zartinad/fulldeployment/wiki/dashboard-Build)
+3. [nginxConfig.sh](https://github.com/zartinad/fulldeployment/wiki/nginx-Config)
 
