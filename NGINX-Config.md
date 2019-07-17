@@ -1,7 +1,8 @@
 **Description**:  This will create a NGINX config file called main that would allow people to access the dashboard. Your react folder will also be copied /var/www/
 
-**Run the script:** `sh nginxConfig.sh [ipAddress] [dashboardFolder]` where `[ipAddress]` and `[dashboardFolder]`. 
-    For example, `sh nginxConfig.sh 165.227.35.11 mk_dashboard`
+**Run the script:** `sh nginxConfig.sh [ipAddress] [dashboardFolder]` where `[ipAddress]` and `[dashboardFolder]` are replaced accordingly. 
+
+For example, `sh nginxConfig.sh 165.227.35.11 mk_dashboard`
 
 **Output:** 
 ```
