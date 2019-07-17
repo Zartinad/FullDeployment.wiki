@@ -20,3 +20,9 @@ Dashboard available in
 ln: failed to create symbolic link '/etc/nginx/sites-enabled/main': File exists
 unlink: cannot unlink '/etc/nginx/sites-enabled/default': No such file or directory
 ```
+
+0. [React/Vue Setup](https://github.com/zartinad/fulldeployment/wiki/react-setup)
+1. [installDependancies.sh](https://github.com/zartinad/fulldeployment/wiki/install-Dependancies)
+2. [dashboardBuild.sh](https://github.com/zartinad/fulldeployment/wiki/dashboard-Build)
+
+**3. [nginxConfig.sh](https://github.com/zartinad/fulldeployment/wiki/nginx-Config)**
