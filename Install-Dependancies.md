@@ -27,6 +27,8 @@ Additionally, if you open your site on a browser it should show the default NGIN
 
 
 0. [React/Vue Setup](https://github.com/zartinad/fulldeployment/wiki/react-setup)
+
 **1. [installDependancies.sh](https://github.com/zartinad/fulldeployment/wiki/install-Dependancies)**
+
 2. [dashboardBuild.sh](https://github.com/zartinad/fulldeployment/wiki/dashboard-Build)
 3. [nginxConfig.sh](https://github.com/zartinad/fulldeployment/wiki/nginx-Config)
