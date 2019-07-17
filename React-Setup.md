@@ -23,4 +23,9 @@ function App() {
 
 * You wanna make sure that it is possible to run `npm run build`. The scripts in this project will run that command and copy over the production build folder to \var\www\.
 
+**0. [React/Vue Setup](https://github.com/zartinad/fulldeployment/wiki/react-setup)**
+1. [installDependancies.sh](https://github.com/zartinad/fulldeployment/wiki/install-Dependancies)
+2. [dashboardBuild.sh](https://github.com/zartinad/fulldeployment/wiki/dashboard-Build)
+3. [nginxConfig.sh](https://github.com/zartinad/fulldeployment/wiki/nginx-Config)
+
 
