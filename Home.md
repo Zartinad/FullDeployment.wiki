@@ -1,4 +1,4 @@
-FullDeployment is meant to automate deploying a multi-server application using Linux, NGINX, MySQL, and PHP (LEMP). By following all the scripts, a backend server, frontend server, and a UI under the path of /dashboard should be available to use.
+FullDeployment is meant to automate deploying a multi-server application using Linux, NGINX, MySQL, and PHP (LEMP). By following all the scripts; a backend server, frontend server, and a UI under the path of /dashboard should be available to use.
  
 Follow the steps below:
 
