@@ -19,13 +19,29 @@ sh setupGit.sh [username] [email]
 sh cloneRepos.sh feature-multiple-currency develop develop
 ```
 
-4. We'll now allocate more ram for the server by swapping some harddisk space for ram. Your server is expected to shutdown.
+4. Let's install all the Node, PM2, NGINX dependencies to run the application. This script will also set up and enable the firewall 
+
+```
+sh installDependancies.sh
+```
+The terminal should show this at the end
+
+```
+You can now access your default nginx website here
+[Your IP Address]
+```
+
+If you access this address, you should see the default NGINX website
+
+![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/installDependanciesNGINX.png "Defualt NGINX PAGE")
+
+5. We'll now allocate more ram for the server by swapping some harddisk space for ram. Your server is expected to shutdown.
 
 ```
 sh swapFile.sh
 ```
 
-5. Lets connect back to the server and cd back into FullDeployment
+6. Lets connect back to the server and cd back into FullDeployment
 
 ```
 cd ~/FullDeployment
