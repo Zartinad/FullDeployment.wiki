@@ -1,9 +1,9 @@
-FullDeployment is meant to automate deploying a multi-server application using Linux, NGINX, MySQL, and PHP (LEMP). By following all the scripts; a backend server, frontend server, and a UI under the path of /dashboard should be available to use.
+FullDeployment is meant to automate deploying a multi-server application using Linux, NGINX, MySQL, and PHP (LEMP) and Node.
  
 Follow the steps below:
-
-0. [React/Vue Setup](https://github.com/zartinad/fulldeployment/wiki/react-setup)
-1. [installDependancies.sh](https://github.com/zartinad/fulldeployment/wiki/install-Dependancies)
-2. [dashboardBuild.sh](https://github.com/zartinad/fulldeployment/wiki/dashboard-Build)
-3. [nginxConfig.sh](https://github.com/zartinad/fulldeployment/wiki/nginx-Config)
-
+0. [Initial Setup](https://github.com/zartinad/fulldeployment/wiki/initial-setup)
+1. [Database Setup](https://github.com/zartinad/fulldeployment/wiki/database-setup)
+2. [NGINX Setup](https://github.com/zartinad/fulldeployment/wiki/nginx-setup)
+3. [Backend Setup](https://github.com/zartinad/fulldeployment/wiki/backend-setup)
+4. [FrontendServer Setup](https://github.com/zartinad/fulldeployment/wiki/frontendserver-setup)
+5. [FrontendApp Setup](https://github.com/zartinad/fulldeployment/wiki/frontendapp-setup)
