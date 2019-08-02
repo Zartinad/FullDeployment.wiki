@@ -29,7 +29,11 @@ For the following BTC and Clam inputs, you can leave empty unless you know them
 ```
 sh setupBackendServer.sh transaction-methods
 ```
-You should see load_config and server up on pm2 at the end of the terminal screen
+Note, when you first run this command, you may see an error sign from the terminal. There is nothing to be concerned as the script was attempting to delete the servers if it existed.
+
+![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/backenderror.png "Backend Error")
+
+What you should be looking for is the load_config and server up on pm2 at the end of the terminal screen
 ![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/backendlive.png "Backend Running")
 
 [Next Step: 4. FrontendServer Setup](https://github.com/zartinad/fulldeployment/wiki/frontendserver-setup)
