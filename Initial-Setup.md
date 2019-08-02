@@ -46,3 +46,5 @@ You can now access your default nginx website here
 If you access this address, you should see the default NGINX website
 
 ![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/installDependanciesNGINX.png "Defualt NGINX PAGE")
+
+[Next Step: 1.Database Setup](https://github.com/zartinad/fulldeployment/wiki/database-setup)
