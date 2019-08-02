@@ -1,0 +1,1 @@
+The next commands will install and setup mysql and phpmyadmin to be used for the application.
