@@ -50,4 +50,4 @@ When you have successfully logged in, notice that the "live" database has been c
 ![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminlive.png "live database")
 
 
-[Next Step: 2. NGINX Setup](https://github.com/zartinad/fulldeployment/wiki/nginx-setup)
+[Next Step: 2. Backend Setup](https://github.com/zartinad/fulldeployment/wiki/Backend-setup)
