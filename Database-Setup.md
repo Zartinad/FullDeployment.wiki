@@ -48,3 +48,6 @@ When you enter phpmyadmin through your browser, enter the username (i.e **app**)
 When you have successfully logged in, notice that the "live" database has been created for you.
 
 ![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/phpmyadminlive.png "live database")
+
+
+[Next Step: 2. NGINX Setup](https://github.com/zartinad/fulldeployment/wiki/nginx-setup)
