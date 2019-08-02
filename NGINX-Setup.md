@@ -4,3 +4,5 @@ We'll now configure NGINX to reverse proxy our ports for the server and react ap
 ```
 sh setupNGINX.sh
 ```
+
+[Next Step: 4. Backend Setup](https://github.com/zartinad/fulldeployment/wiki/backend-setup)
