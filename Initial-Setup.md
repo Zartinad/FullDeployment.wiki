@@ -50,4 +50,4 @@ If you access this address, you should see the default NGINX website
 
 
 
-[Next Step: 1.Database Setup](https://github.com/zartinad/fulldeployment/wiki/database-setup)
+[Next Step: 1.Database Setup](https://github.com/zartinad/fulldeployment/wiki/nginx-setup)
