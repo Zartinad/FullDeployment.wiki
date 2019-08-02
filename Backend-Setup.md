@@ -29,7 +29,7 @@ For the following BTC and Clam inputs, you can leave empty unless you know them
 ```
 sh setupBackendServer.sh transaction-methods
 ```
-Note, when you first run this command, you may see an error sign from the terminal. There is nothing to be concerned as the script was attempting to delete the servers if it existed.
+Note, when you first run this command, you may see an error sign from the terminal. There is nothing to be concerned as the script was attempting to delete the servers if they existed.
 
 ![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/backenderror.png "Backend Error")
 
