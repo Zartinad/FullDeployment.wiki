@@ -22,6 +22,7 @@ The table is in the order the credential asked from the script.
 7 | fx account | use **fx_user** for development purposes
 8 | withdrawal account | use **withdrawal_user** for development purposes
 
+For the following BTC and Clam inputs, you can leave empty unless you know them
 </details>
 
 #### 2. Next, deploy the server by using the following command
