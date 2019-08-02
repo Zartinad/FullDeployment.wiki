@@ -7,3 +7,5 @@ We'll now deploy the frontend server.
 ```
 Your terminal should show 3 applications running on pm2
 ![alt text](https://github.com/Zartinad/FullDeployment/blob/master/Tutorial_Pictures/frontendlive.png "Frontend Running")
+
+[Next Step: 5. FrontendApp Setup](https://github.com/zartinad/fulldeployment/wiki/frontendapp-setup)
