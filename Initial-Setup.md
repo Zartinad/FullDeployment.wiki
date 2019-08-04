@@ -25,8 +25,13 @@ cd ~/FullDeployment
 sh setupGit.sh [username] [email]
 ```
 
-#### 5. Next, we're going to clone the repos for the project. The arguments of the script are the branches for the backend server, frontend server, then frontend app
+#### 5. Next, we're going to clone the repos for the project. Replace _**<transaction-methods-branch>**_,  _**<frontend-server-branch>**_ and _**<frontend-app-branch>**_ with the corresponding branch names.
 
+```
+sh cloneRepos.sh <transaction-methods-branch> <frontend-server-branch> <frontend-app-branch>
+```
+
+Sample command:
 ```
 sh cloneRepos.sh feature-multiple-currency develop develop
 ```
