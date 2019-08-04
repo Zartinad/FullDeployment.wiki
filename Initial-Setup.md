@@ -7,13 +7,13 @@ git clone https://github.com/Zartinad/FullDeployment.git
 cd FullDeployment
 ```
 
-#### 2. We'll now allocate more ram for the server by swapping some harddisk space for ram. Your server is expected to shutdown after you type the command
+#### 2. We'll now allocate more ram for the server by extending the RAM to the hard disk. Your server is expected to shutdown after you type the command
 
 ```
 sh swapFile.sh
 ```
 
-#### 3. Lets connect back to the server and cd back into FullDeployment
+#### 3. SSH back into the server and cd back into FullDeployment
 
 ```
 cd ~/FullDeployment
