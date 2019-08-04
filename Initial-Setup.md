@@ -25,9 +25,7 @@ cd ~/FullDeployment
 sh setupGit.sh [username] [email]
 ```
 
-#### 5. Next, we're going to clone the repos for the project
-
-Replace **<transaction_methods_branch>** ,  **<frontend_server_branch>** and **<frontend_app_branch>** with the corresponding branch names.
+#### 5. Next, we're going to clone the repos for the project. Replace _**<transaction_methods_branch>**_ ,  _**<frontend_server_branch>**_ and _**<frontend_app_branch>**_ with the corresponding branch names.
 
 ```
 sh cloneRepos.sh <transaction_methods_branch> <frontend_server_branch> <frontend_app_branch>
