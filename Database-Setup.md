@@ -1,6 +1,8 @@
 The next commands will install and setup mysql and phpmyadmin to be used for the application.
 
-#### 1. Install mysql with the command below. The script will setup mysql with the database schema needed to run the application. It will also prompt you to set a mysql root password, and credentials to set a new user. To be consistent, we recommend that you set the user to `app`.
+#### 1. Install MySQL with the command below. The script will setup MySQL with the database schema needed to run the application. It will also prompt you to set a mysql root password, and credentials to set a new user. 
+
+When prompted for the username enter `app`
 
 ```
 sh installMySQL.sh
