@@ -8,3 +8,7 @@ Follow the steps below:
 3. [Backend Setup](https://github.com/zartinad/fulldeployment/wiki/backend-setup)
 4. [FrontendServer Setup](https://github.com/zartinad/fulldeployment/wiki/frontendserver-setup)
 5. [FrontendApp Setup](https://github.com/zartinad/fulldeployment/wiki/frontendapp-setup)
+6. [Unit Tests](https://github.com/zartinad/fulldeployment/wiki/unit-tests)
+
+---
+7. [Changing Branches](https://github.com/zartinad/fulldeployment/wiki/unit-tests)
