@@ -12,10 +12,11 @@ The table is in the order the credential asked from the script.
 
 \# | Credential | Notes |
 --- | --- | ---
-1 | mysql ip address | Leave blank (by hitting **ENTER** immediately) to autofill to your server's IP address or enter another IP address if desired
-2| mysql user | This is what you set during the MYSQL install step. We suggested that it was set to **app**
-3 | mysql user password | Password for user above
-4 | mysql database | Use **live** for development purposes
+1   |host| Type Yes or Y to use default ip address or type No or N to use a manual one
+1.1 |http| Type No
+2   |user| Type the user you set up in mysql setup. We recommended **app**
+3   |password | Type the password for the user above
+4   |database| Type **live**
 </details>
 
 Like the backend server setup, there may be an error sign at the beginning but there is nothing to worry as the script is attempting to delete the old frontend server if it existed
