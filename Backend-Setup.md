@@ -13,16 +13,16 @@ The table is in the order the credential asked from the script.
 
 \# | Credential | Notes |
 --- | --- | ---
-1 | mysql ip address | Leave blank (by hitting **ENTER** immediately) to autofill to your server's IP address or enter another IP address if desired
-2| mysql user | This is what you set during the MYSQL install step. We suggested that it was set to **app**
-3 | mysql user password | Password for user above
-4 | mysql database | Use **live** for development purposes
-5 | investment account | use **investment_user** for development purposes
-6 | rake account | use **rake_user** for development purposes
-7 | fx account | use **fx_user** for development purposes
-8 | withdrawal account | use **withdrawal_user** for development purposes
+1   | DB_USER | This is the user you setup in the mysql install. We recommended that you put **app**
+2   | DB_HOST | Type Y or Yes to use you server's ip address or type N or No to enter a manual one
+3    | DB_PASS | Your password for DB_USER
+4    | DB_DATABASE | Type **live**
+5    | INVESTMENT_ACNT | Type **investment_user**
+6    | RAKE_ACNT | Type **rake_user**
+7    | FX_ACNT | Type **fx_user**
+8    | WITHDRAWAL_FEES_ACNT | Type **withdrawal_user**
 
-For the following BTC and Clam inputs, you can leave empty unless you know them
+The following BTC and Clam inputs, you can leave empty unless you know them
 </details>
 
 #### 2. Next, deploy the server by using the following command
