@@ -11,4 +11,4 @@ Follow the steps below:
 6. [Unit Tests](https://github.com/zartinad/fulldeployment/wiki/unit-tests)
 
 ---
-7. [Changing Branches](https://github.com/zartinad/fulldeployment/wiki/unit-tests)
+7. [Switching Branches](https://github.com/zartinad/fulldeployment/wiki/switching-branches)
