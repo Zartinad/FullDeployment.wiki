@@ -13,5 +13,5 @@ sh changeBranch.sh frontend-app feature_transctionHistory
 Make sure you run the right setup script again to see the changes. It will ask you the same credentials as before when you set it up the first time. [Reference](https://github.com/zartinad/fulldeployment/wiki/frontendapp-setup)
 
 ```
-sh setupFrontendApp frontend-app
+sh setupFrontendApp.sh frontend-app
 ```
