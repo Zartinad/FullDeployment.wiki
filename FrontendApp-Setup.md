@@ -14,7 +14,7 @@ The table is in the order the credential asked from the script.
 
 \# | Credential | Notes |
 --- | --- | ---
-1   |serverIP| Type Yes or Y to use default ip address or type No or N to use a manual one
+1   |serverIP| Type Yes or Y to use default IP address or type No or N to use a manual one
 2   |http| Type Yes
 
 </details>
@@ -27,7 +27,10 @@ Website up at [ip-address]
 
 ---
 
-**[OPTIONAL STEP]** For frontend apps that don't utilize the config.js file found under frontend-app/src/, you can use the script below to change all the ip address in frontend-app/src/ to use the server's ip address
+**[OPTIONAL STEP]** 
+Sometimes, when the frontend-app repo does not use the config.js file (found under frontend-app/src/) for API calls, the frontend-app deployed will not run accordingly.
+This is because the frontend-app may have a hardcoded IP address when creating react pages/components.
+As such, you can run the following script to change all the hardcoded IP address in the react files. It will prompt if you want to use the server's IP address. Select **Yes**
 
 ```
 node consistentIP.js frontend-app/src/
