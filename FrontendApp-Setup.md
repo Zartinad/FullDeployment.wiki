@@ -25,4 +25,20 @@ Your terminal should look like this at the end:
 Website up at [ip-address]
 ```
 
+---
+
+**[OPTIONAL STEP]** For frontend apps that don't utilize the config.js file found under frontend-app/src/, you can use the script below to change all the ip address in frontend-app/src/ to use the server's ip address
+
+```
+node consistentIP.js frontend-app/src/
+```
+
+Then run the setup script again to make sure that the new changes are recognized by NGINX
+
+```
+sh setupFrontendApp.sh frontend-app
+```
+
+---
+
 Next Step: [Unit Tests](https://github.com/Zartinad/FullDeployment/wiki/Unit-Tests)
