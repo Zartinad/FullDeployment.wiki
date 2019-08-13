@@ -28,6 +28,7 @@ Website up at [ip-address]
 ---
 
 **[OPTIONAL STEP]** 
+
 Sometimes, when the frontend-app repo does not use the config.js file (found under frontend-app/src/) for API calls, the frontend-app deployed will not run accordingly.
 
 This is because the frontend-app may have a hardcoded IP address when creating react pages/components.
